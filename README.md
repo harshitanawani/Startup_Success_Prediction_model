@@ -92,10 +92,3 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 - No hyperparameter tuning has been performed yet; a `GridSearchCV` sweep over parameters like `max_depth` and `min_samples_leaf` may improve performance.
 - Label encoding imposes an arbitrary order on nominal categories; one-hot encoding could be explored for lower-cardinality categorical fields.
 
-## Author
-
-Add your name and contact/LinkedIn here.
-
-## License
-
-Add a license (e.g. MIT) here if you'd like this repository to be open source.
